@@ -1,0 +1,3 @@
+﻿Modelo,Clusters,Ruido,Cobertura,Silhouette_asignados
+K-Means,5,0,1.0,0.4170565792191619
+DBSCAN,5,55,0.8690476190476191,0.456664569039809

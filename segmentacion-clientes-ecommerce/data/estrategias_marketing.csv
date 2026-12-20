@@ -1,0 +1,6 @@
+﻿cluster,Segmento,Clientes,Justificacion,Estrategia
+0,Cliente frecuente,103,13.29 compras/mes; 26.02 reseñas.,Crear un programa de fidelización con recompensas por compras repetidas.
+1,Cliente ocasional,101,Recencia de 208.69 días; 2.33 compras/mes.,Enviar campañas de reactivación y recordatorios de productos de interés.
+2,Cliente premium,102,Ticket de 259.04 USD; descuento promedio 21.36%.,Ofrecer beneficios exclusivos y recomendaciones de productos de alto valor.
+3,Cliente con fricción,12,5.00 devoluciones/año; abandono de 89.82%.,Revisar causas de devoluciones y abandono; mejorar asistencia y experiencia de compra.
+4,Cazador de ofertas,102,Descuento promedio 74.70%; ticket de 55.00 USD.,Enviar cupones segmentados y avisos de promociones relevantes.

@@ -1,0 +1,10 @@
+﻿Variable,Q1,Q3,IQR,Limite_inferior,Limite_superior,Extremos
+frecuencia_compras_mes,2.1697499999999996,9.2205,7.05075,0.5,20.0,0
+ticket_promedio_usd,59.28175,182.95725,123.67549999999999,5.0,500.0,0
+dias_desde_ultima_compra,17.0,128.5,111.5,1.0,365.0,0
+num_categorias_distintas,3.0,8.0,5.0,1.0,15.0,0
+porcentaje_compras_con_descuento,0.211,0.6,0.389,0.0,1.0,0
+num_devoluciones_año,1.0,2.0,1.0,0.0,5.0,12
+horas_navegacion_semana,4.94975,12.554499999999999,7.604749999999999,0.5,30.0,0
+num_reviews_escritos,3.0,17.0,14.0,0.0,50.0,0
+tasa_abandono_carrito,0.2005,0.6074999999999999,0.4069999999999999,0.0,1.0,0

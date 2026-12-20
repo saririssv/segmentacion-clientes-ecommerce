@@ -1,0 +1,12 @@
+﻿Indicador,Valor
+Clientes,420.0
+K_codo,5.0
+K_silhouette,5.0
+K_elegido,5.0
+Silhouette_KMeans,0.4170565792191619
+Varianza_PCA_pct,63.92734492893588
+DBSCAN_eps,1.5
+DBSCAN_min_samples,8.0
+DBSCAN_clusters,5.0
+DBSCAN_ruido,55.0
+ARI_sin_ruido,1.0
